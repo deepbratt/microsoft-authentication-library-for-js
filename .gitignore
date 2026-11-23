@@ -286,4 +286,4 @@ junit.xml
 
 # ApiExtractor
 temp/
-.env
+config.bat
